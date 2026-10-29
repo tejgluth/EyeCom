@@ -1,0 +1,7 @@
+# For simulate.py. MediaPipe 0.10.21 needs Python 3.12 or older.
+mediapipe==0.10.21
+opencv-python
+scikit-learn
+ai-edge-litert
+numpy
+pillow>=10.1

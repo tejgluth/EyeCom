@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eyecom"
+version = "0.5.0"
+description = "Eye tracking and gaze typing for EyeCom AR glasses"
+requires-python = ">=3.11"
+dependencies = ["numpy", "pillow>=10.1"]
+
+[project.optional-dependencies]
+device = ["ai-edge-litert", "luma.oled", "smbus2", "pyserial"]
+sim = ["mediapipe==0.10.21", "opencv-python", "scikit-learn", "ai-edge-litert"]
+train = ["tensorflow"]
+
+[tool.setuptools.packages.find]
+include = ["eyecom*"]
+
+[tool.setuptools.package-data]
+eyecom = ["data/*.txt"]
