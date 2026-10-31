@@ -1,0 +1,13 @@
+[Unit]
+Description=EyeCom glasses
+After=multi-user.target
+
+[Service]
+User=@USER@
+WorkingDirectory=@DIR@
+ExecStart=@DIR@/.venv/bin/python -m eyecom.device.main --config config/glasses.toml
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

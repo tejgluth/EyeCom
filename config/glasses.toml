@@ -1,0 +1,34 @@
+# Settings for the glasses. Anything left out uses the defaults in eyecom/config.py.
+
+# model = "models/my_gaze_net.tflite"   # leave out to use the bundled network
+calibration = "~/.local/share/eyecom/calibration.json"
+
+[camera]
+size = [640, 480]
+crop = [0, 0, 640, 480]   # x, y, width, height; keep it 4:3 and centered on the eye
+flip = false
+fps = 30.0
+
+[display]
+kind = "oled"             # oled, framebuffer, serial or none
+driver = "ssd1306"        # must match your panel's controller
+bus = "i2c"
+size = [128, 64]          # must match your panel; 128x64 is the smallest that fits the keyboard
+address = 0x3C
+reset_pin = 17
+mirror = false            # turn on if text looks backwards through the combiner
+
+[controls]
+button_pin = 27
+led_pin = 22
+
+[power]
+steady_fps = 20.0
+warm_c = 70.0
+hot_c = 78.0
+battery_adc = false       # set true once an ADS1115 is wired up
+
+[typing]
+dwell_time = 0.8
+cooldown = 0.5
+adapt = false             # experimental self-correcting calibration
