@@ -67,7 +67,7 @@ class DeadZone:
             self.cursor = (x, y)
             return self.cursor
         cx, cy = self.cursor
-        if (x - cx) ** 2 + (y - cy) ** 2 > self.radius ** 2:
+        if (x - cx) ** 2 + (y - cy) ** 2 >= self.radius ** 2:
             self.cursor = (x, y)
         return self.cursor
 
