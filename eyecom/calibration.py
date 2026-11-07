@@ -53,7 +53,7 @@ class CalibrationSample:
 def make_grid(columns: int = 3, rows: int = 3, margin: float = 0.1) -> List[Tuple[float, float]]:
     if columns < 2 or rows < 2:
         raise ValueError("grid needs at least two columns and rows")
-    if not 0.0 <= margin <= 0.5:
+    if not 0.0 <= margin < 0.5:
         raise ValueError("margin must be in [0, 0.5)")
     xs = [margin + (1.0 - 2 * margin) * i / (columns - 1) for i in range(columns)]
     ys = [margin + (1.0 - 2 * margin) * j / (rows - 1) for j in range(rows)]
