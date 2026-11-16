@@ -53,7 +53,7 @@ class FrameDecoder:
                 self.dropped += 1
                 continue
             length = self._buffer[1]
-            if length > MAX_PAYLOAD + 4:
+            if length < 6 or length > MAX_PAYLOAD + 4:
                 del self._buffer[0]
                 self.dropped += 1
                 continue
