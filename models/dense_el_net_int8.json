@@ -1,0 +1,22 @@
+{
+  "data": "rendered eyes, not real people",
+  "test_images": 1500,
+  "iris_center_error_px": {
+    "median": 0.74,
+    "p95": 2.42
+  },
+  "pupil_center_error_px": {
+    "median": 0.6,
+    "p95": 2.43
+  },
+  "open_eyes_missed": 0.0015,
+  "closed_eyes_not_detected": 0.0052,
+  "input_px": [
+    128,
+    96
+  ],
+  "parameters": 43874,
+  "size_kb": 88.9,
+  "training_images": 24000,
+  "epochs": 24
+}
