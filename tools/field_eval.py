@@ -12,7 +12,7 @@ def error_stats(errors_px: Sequence[float]) -> Dict[str, float]:
         return {"count": 0, "mean": 0.0, "median": 0.0, "p95": 0.0, "max": 0.0}
     count = len(values)
     median = values[count // 2] if count % 2 else (values[count // 2 - 1] + values[count // 2]) / 2
-    p95_index = min(count - 1, math.floor(0.95 * count))
+    p95_index = min(count - 1, math.ceil(0.95 * count) - 1)
     return {
         "count": count,
         "mean": sum(values) / count,
